@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08231C77-8C80-4629-BF1A-34A723419A1B}|CleanArchCurd\\API.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\cleanarchcurd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08231C77-8C80-4629-BF1A-34A723419A1B}|CleanArchCurd\\API.csproj|solutionrelative:cleanarchcurd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\application\\interface\\ienrollcourseinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|solutionrelative:application\\interface\\ienrollcourseinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3633DA62-D696-4DF8-BE99-EDC1591FBED6}|MiddlewareServices\\MiddlewareServices.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\middlewareservices\\execptionhandlingmiddlewear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3633DA62-D696-4DF8-BE99-EDC1591FBED6}|MiddlewareServices\\MiddlewareServices.csproj|solutionrelative:middlewareservices\\execptionhandlingmiddlewear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1A4855-E12F-487C-A6A1-2A6557B74D81}|Infrastructure\\Infrastructure.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\infrastructure\\data\\enrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C1A4855-E12F-487C-A6A1-2A6557B74D81}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\enrolldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C1A4855-E12F-487C-A6A1-2A6557B74D81}|Infrastructure\\Infrastructure.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\infrastructure\\repositroy\\enrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C1A4855-E12F-487C-A6A1-2A6557B74D81}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositroy\\enrollrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\application\\interface\\ienrollcourserepositryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|solutionrelative:application\\interface\\ienrollcourserepositryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|d:\\my_data\\coding practice\\curd practice\\cleanarchcurd\\application\\services\\enrollcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{247F2347-D6C8-499C-BFB8-54CAC0903508}|Application\\Application.csproj|solutionrelative:application\\services\\enrollcourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExecptionHandlingMiddlewear.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\MiddlewareServices\\ExecptionHandlingMiddlewear.cs",
+              "RelativeDocumentMoniker": "MiddlewareServices\\ExecptionHandlingMiddlewear.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\MiddlewareServices\\ExecptionHandlingMiddlewear.cs",
+              "RelativeToolTip": "MiddlewareServices\\ExecptionHandlingMiddlewear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:18:28.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnrollDbContext.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Infrastructure\\Data\\EnrollDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\EnrollDbContext.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Infrastructure\\Data\\EnrollDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\EnrollDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:07:39.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnrollRepository.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Infrastructure\\Repositroy\\EnrollRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositroy\\EnrollRepository.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Infrastructure\\Repositroy\\EnrollRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositroy\\EnrollRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:06:09.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEnrollCourseRepositryInterface.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Interface\\IEnrollCourseRepositryInterface.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\IEnrollCourseRepositryInterface.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Interface\\IEnrollCourseRepositryInterface.cs",
+              "RelativeToolTip": "Application\\Interface\\IEnrollCourseRepositryInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:06:01.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnrollCourseService.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Services\\EnrollCourseService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\EnrollCourseService.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Services\\EnrollCourseService.cs",
+              "RelativeToolTip": "Application\\Services\\EnrollCourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:05:40.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEnrollCourseInterface.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Interface\\IEnrollCourseInterface.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\IEnrollCourseInterface.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\Application\\Interface\\IEnrollCourseInterface.cs",
+              "RelativeToolTip": "Application\\Interface\\IEnrollCourseInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:05:28.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\CleanArchCurd\\Program.cs",
+              "RelativeDocumentMoniker": "CleanArchCurd\\Program.cs",
+              "ToolTip": "D:\\My_Data\\Coding Practice\\Curd Practice\\CleanArchCurd\\CleanArchCurd\\Program.cs",
+              "RelativeToolTip": "CleanArchCurd\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:02:40.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

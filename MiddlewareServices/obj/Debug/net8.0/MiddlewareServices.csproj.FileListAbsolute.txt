@@ -1,0 +1,12 @@
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\bin\Debug\net8.0\MiddlewareServices.deps.json
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\bin\Debug\net8.0\MiddlewareServices.dll
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\bin\Debug\net8.0\MiddlewareServices.pdb
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.csproj.AssemblyReference.cache
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.GeneratedMSBuildEditorConfig.editorconfig
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.AssemblyInfoInputs.cache
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.AssemblyInfo.cs
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.csproj.CoreCompileInputs.cache
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.dll
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\refint\MiddlewareServices.dll
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\MiddlewareServices.pdb
+D:\My_Data\Coding Practice\Curd Practice\CleanArchCurd\MiddlewareServices\obj\Debug\net8.0\ref\MiddlewareServices.dll
